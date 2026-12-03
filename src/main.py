@@ -1,5 +1,4 @@
-# Gestor de Academia
-# Para rodar: python src/main.py
+
 
 from services.gerenciador import Gerenciador
 
