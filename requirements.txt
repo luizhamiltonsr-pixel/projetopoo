@@ -1,0 +1,1 @@
+# Nao usamos bibliotecas externas, so as que ja vem com o Python (csv, os e datetime).
