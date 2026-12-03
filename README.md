@@ -2,7 +2,7 @@
 
 Trabalho de Programação Orientada a Objetos, professor(a) _nome_.
 
-Integrantes: _Nome 1, Nome 2, Nome 3_
+Integrantes: Luiz Hamilton sOuza Rodrigues e Keven dos Santos
 
 ## Sobre o projeto
 
