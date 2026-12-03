@@ -1,0 +1,1 @@
+Prints do programa funcionando (menu, cadastro, alertas, csv e commits).
