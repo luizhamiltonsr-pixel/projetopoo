@@ -1,4 +1,4 @@
-# Aviso sobre um aluno com a matricula vencida ou perto de vencer
+
 
 class Alerta:
     def __init__(self, aluno, mensagem):
