@@ -67,10 +67,10 @@ python src/main.py
 
 | Integrante | O que fez |
 |---|---|
-| _Nome 1_ | Classes dos planos (Plano, PlanoMensal e PlanoAnual) |
-| _Nome 2_ | Classes Aluno e Alerta |
-| _Nome 3_ | Gerenciador e salvamento no CSV |
-| _Nome 4_ | Menu (main.py), diagrama e relatório |
+| Luiz | Classes dos planos (Plano, PlanoMensal e PlanoAnual) |
+| Luiz | Classes Aluno e Alerta |
+| Keven | Gerenciador e salvamento no CSV |
+| Keven | Menu (main.py), diagrama e relatório |
 
 ## 8. Evidências
 
