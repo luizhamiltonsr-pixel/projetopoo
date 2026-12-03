@@ -1,9 +1,8 @@
-# Classe base dos planos da academia.
-# PlanoMensal e PlanoAnual herdam desta classe.
+
 
 class Plano:
     def __init__(self, nome, valor_mensal, duracao_meses):
-        # atributos privados (encapsulamento)
+       
         self.__nome = nome
         self.__valor_mensal = valor_mensal
         self.__duracao_meses = duracao_meses
@@ -17,7 +16,7 @@ class Plano:
     def get_duracao_meses(self):
         return self.__duracao_meses
 
-    # quanto o aluno paga no plano inteiro
+   
     def valor_total(self):
         return self.__valor_mensal * self.__duracao_meses
 
