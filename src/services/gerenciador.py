@@ -7,13 +7,13 @@ from models.alerta import Alerta
 from models.plano_mensal import PlanoMensal
 from models.plano_anual import PlanoAnual
 
-# o arquivo com os dados fica na pasta "dados", na raiz do projeto
+
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 PASTA = os.path.join(RAIZ, "dados")
 ARQUIVO = os.path.join(PASTA, "alunos.csv")
 
 
-# Guarda a lista de alunos e faz o que o menu pede (cadastrar, remover, etc.)
+
 class Gerenciador:
     def __init__(self):
         self.__planos = {"Mensal": PlanoMensal(), "Anual": PlanoAnual()}
@@ -26,7 +26,7 @@ class Gerenciador:
     def get_alunos(self):
         return self.__alunos
 
-    # le os alunos do arquivo csv (se ele ja existir)
+   
     def carregar(self):
         if not os.path.exists(ARQUIVO):
             return
@@ -45,7 +45,7 @@ class Gerenciador:
                 aluno = Aluno(linha["nome"], linha["email"], plano, data, presencas)
                 self.__alunos.append(aluno)
 
-    # grava todos os alunos no arquivo csv
+   
     def salvar(self):
         os.makedirs(PASTA, exist_ok=True)
 
@@ -61,7 +61,7 @@ class Gerenciador:
                     ";".join(a.get_presencas()),
                 ])
 
-    # procura o aluno pelo email, devolve None se nao achar
+   
     def buscar_aluno(self, email):
         for aluno in self.__alunos:
             if aluno.get_email().lower() == email.lower():
@@ -70,7 +70,7 @@ class Gerenciador:
 
     def cadastrar_aluno(self, nome, email, nome_plano):
         if self.buscar_aluno(email) is not None:
-            return False  # ja existe esse email
+            return False 
         novo = Aluno(nome, email, self.__planos[nome_plano])
         self.__alunos.append(novo)
         self.salvar()
@@ -84,7 +84,7 @@ class Gerenciador:
         self.salvar()
         return True
 
-    # devolve "ok", "repetida" ou "nao_encontrado"
+  
     def registrar_presenca(self, email):
         aluno = self.buscar_aluno(email)
         if aluno is None:
@@ -94,8 +94,7 @@ class Gerenciador:
             return "ok"
         return "repetida"
 
-    # cria um alerta para quem esta com a matricula vencida
-    # ou vencendo nos proximos dias
+   
     def gerar_alertas(self, dias_limite=7):
         alertas = []
         for aluno in self.__alunos:
